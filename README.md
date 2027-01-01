@@ -14,5 +14,6 @@
 - [DodoPayments](https://github.com/dodopayments/billingsdk/pull/336) · fixed a 404 on the checkout success dialog
 - [Activepieces](https://github.com/activepieces/activepieces/pull/10869) · fixed the page filter in the Google Search Console connector
 - [Nanocoder](https://github.com/Nano-Collective/nanocoder/pull/590) · stopped the chat view from scrolling when typing `/`
+- [Jenkins Performance Plugin](https://github.com/jenkinsci/performance-plugin/pull/549) · fixed percentile rank rounding in performance and URI reports 
 
 <p align="center"><sub>Open to work</sub></p>
